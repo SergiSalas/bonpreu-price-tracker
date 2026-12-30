@@ -11257,3 +11257,39 @@ id,product_id,name,old_price,new_price,change_date
 11256,252cc25d-6fb7-4217-885f-06e45ba343b1,Tomàquet madur 1 u.,2.49,0.32,2026-12-30 00:05:03
 11257,07177184-008a-43bb-9789-896abb15c566,ZESPRI Kiwi verd en safata de 500 g,3.49,2.79,2026-12-30 00:05:03
 11258,25805d40-2fda-4f96-95de-753b7a498922,Llimona 1 u.,0.65,0.6,2026-12-30 00:05:06
+11259,9bf1a5c2-f43b-4ebf-adf5-93b0029668d1,LA COLLITA Endívies en safata de 3 o 4 u.,1.89,2.05,2026-12-30 14:29:57
+11260,632ed9fe-1ea8-4e5b-9126-2b3ccff86e55,LA COLLITA Llimona malla 1 kg,1.49,1.89,2026-12-30 14:29:57
+11261,94bb147f-d5cd-49ad-80d7-e01e91287caf,LA COLLITA Patata blanca bossa 4 kg,3.99,5.49,2026-12-30 14:29:57
+11262,9cdf1115-b264-4d6b-a373-41cbda753dcc,LA COLLITA Taronges malla de 2 kg,2.49,2.89,2026-12-30 14:29:57
+11263,c6123710-251a-4803-9de2-9dba5bfb9f51,LA COLLITA Tomàquet per sucar pa en capsa de 500 g,2.59,2.89,2026-12-30 14:29:57
+11264,252cc25d-6fb7-4217-885f-06e45ba343b1,Tomàquet madur 1 u.,0.32,2.49,2026-12-30 14:29:57
+11265,07177184-008a-43bb-9789-896abb15c566,ZESPRI Kiwi verd en safata de 500 g,2.79,3.49,2026-12-30 14:29:57
+11266,3b035405-d0d4-48a6-afb2-01338503ece7,Llima 1 u.,0.4,0.43,2026-12-30 14:30:01
+11267,180c7df3-0401-4040-b5df-feff806b8b18,VICENS Torró de crema cremada,19.95,5.95,2026-12-30 14:42:19
+11268,badbb30e-ee55-4892-b5b2-ccea627e8a69,VICENS Torró tou d'ametlla,19.95,5.95,2026-12-30 14:42:19
+11269,92ae9fa6-3b43-4e94-b90d-b5917dbda91e,EL COTO Caixa vi negre DOQ Rioja criança,35.7,39.3,2026-12-30 14:44:52
+11270,62165af5-da85-4e3f-a7ef-f5d7251476c0,IMUS Caixa vi negre DO Montsant Km0,35.7,26.78,2026-12-30 14:44:52
+11271,2634c485-8b46-410c-b5b4-83b78fa733c7,PROTOS Caixa vi negre DO Ribera Duero,59.7,53.94,2026-12-30 14:44:52
+11272,0a0fa0bc-9c63-4e17-bbb4-00cd6d62e6a8,TINES DE ROQUETA Caixa de vi negre Cabernet DO Catalunya Km0,26.96,35.94,2026-12-30 14:44:52
+11273,d373b2d9-c6a7-46ad-b34d-ee2b7399c6de,TORRES CASTA Caixa vi rosat DO Catalunya De Casta Km0,22.91,22.74,2026-12-30 14:44:52
+11274,b6c3c7d4-49a6-438c-bbd2-edc874168b1a,BACH Vi blanc semi dolç DO Catalunya Km0,29.94,22.46,2026-12-30 14:44:55
+11275,4e70f704-c494-44f7-9b79-083e9d0eef4a,BUSCA-RAONS Caixa vi negre DO Costers del Segre,32.94,21.41,2026-12-30 14:44:55
+11276,a9602da9-34d7-4ebf-8a4a-4e2781706ec6,CABRÓ Caixa vi blanc DO Catalunya Km0,21.16,23.81,2026-12-30 14:44:55
+11277,e4fa4614-c703-4d98-9504-f2ccfc59df0c,CLOT D'ENCÍS Caixa vi negre DO Terra Alta Km0,19.8,29.7,2026-12-30 14:44:55
+11278,f571a152-be7c-4588-88d3-38c0b6afd0cc,EDERRA Caixa de vi negre DO Rioja criança,35.94,29.94,2026-12-30 14:44:55
+11279,e9a1ce7e-8b22-466b-aee9-e5e40b44def2,GR 65-5 Caixa de vi negre DO Montsant km0,53.7,47.7,2026-12-30 14:44:55
+11280,e39eaa96-64dc-4ab1-9f09-defb87a18f43,KRIPTA FRANC Caixa de Corpinnat Brut ecològic,71.7,71.1,2026-12-30 14:44:55
+11281,e814c223-611a-4a1a-b7ba-2e445a2be45b,LACRIMA B. HERETAT Caixa de cava Brut Nature guarda ecològic,47.94,31.16,2026-12-30 14:44:55
+11282,1abbc437-fce5-4801-b73a-65af1ee62e20,PERELADA Caixa de vi negre Reserva DO Empordà 5 Finques Km0,80.7,71.7,2026-12-30 14:44:55
+11283,577e3d55-5064-43f0-a1fe-129b90b5b055,RAIMAT CLAMOR Caixa de vi blanc ecològic Costers del Segre Km0,41.7,31.28,2026-12-30 14:44:55
+11284,b14c2fee-3703-4331-b7e2-a5044935c06f,SINOLS Caixa de vi negre DO Empordà Km0,32.94,24.71,2026-12-30 14:44:55
+11285,fcb73ee9-1b42-4646-a44c-6117f186f6b7,TAL COM RAJA Caixa de vi blanc DO Terra Alta Km0,41.7,27.11,2026-12-30 14:44:55
+11286,ef3283a0-aaa1-4654-8c62-53106af6bc70,TERRA CÀLIDA Caixa de vi blanc DO Catalunya Km0,29.94,19.46,2026-12-30 14:44:55
+11287,6d46e052-a9e2-4910-88f3-7db012a7cb5a,BONPREU Filet de vedella sencer,54.59,45.99,2026-12-30 14:45:04
+11288,7d9ed0a0-7d73-4187-b9c2-b3f6a21aa355,FERRER Vieires amb corall 10/15,8.59,5.95,2026-12-30 14:45:04
+11289,0194df14-7e35-4353-a29d-bc57df72cb6d,GRAN CAPITAN Formatge curat tallat,5.49,5.79,2026-12-30 14:45:04
+11290,594f1fec-9bb1-45eb-b086-21e30f18a4ef,MARTIKO Salmó fumat tradicional,3.99,2.99,2026-12-30 14:45:04
+11291,d10e738c-4425-4aa9-8ee2-843eb6c12731,MONTBRÚ Formatge de cabra novell Km0,7.19,7.49,2026-12-30 14:45:04
+11292,789eeb51-fd34-49bd-8c8f-8b929abec7e1,PERAFITA Coca d'anís Km0,10.49,9.95,2026-12-30 14:45:04
+11293,2ddb72da-5245-4182-ad18-8671076b7296,PRÉSIDENT Formatge de cabra rull,3.89,3.99,2026-12-30 14:45:04
+11294,178068d6-08d5-4744-af54-64a73d54260c,ROYAL Salmó fumat baix en sal,5.89,5.99,2026-12-30 14:45:04
